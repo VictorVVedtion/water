@@ -1,0 +1,26 @@
+# Binaries
+water
+water.exe
+/dist/
+
+# Go
+*.test
+*.out
+vendor/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Session files (local state)
+.water/
+
+# Debug
+__debug_bin*
